@@ -1,1 +1,1 @@
-Xpotron UNSA
+![](http://xpotron.com/img/portada13.png)Xpotron UNSA
